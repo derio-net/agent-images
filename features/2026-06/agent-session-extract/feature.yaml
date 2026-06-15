@@ -1,0 +1,9 @@
+fr_schema: 1
+base: 56c652ede9414152ec12b068f271b160937b52cf
+heads:
+- 0958feddc44160bf63fdf2e6a3ca4193c9f892df
+formerly:
+  features:
+  - 2026-06-15--obs--agentic-alert-helper
+  plans:
+    agent-session-extract: 2026-06-15-agent-session-extract
