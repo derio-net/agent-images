@@ -1,0 +1,9 @@
+fr_schema: 1
+base: 9ed77051510f570a3e9d87f2ee7f642f86cac093
+heads:
+- 17863e74868922000776555becc21a2ef194f729
+formerly:
+  features:
+  - 2026-06-17--obs--alert-agent-session-reliability
+  plans:
+    agent-session-persistence: 2026-06-17-agent-session-persistence
