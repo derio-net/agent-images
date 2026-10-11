@@ -1,0 +1,9 @@
+fr_schema: 1
+base: b7e0cbce2967f54d4310ee2c18c6108896e817a9
+heads:
+- 81fbd021a263f7861b645268eef3544c7db72378
+formerly:
+  features:
+  - debug-2026-10-10-agent-session-once
+  debug:
+    agent-session-once: 2026-10-10-agent-session-once
