@@ -1,0 +1,9 @@
+fr_schema: 1
+base: dbb1b7fadf6594cdc659d964a4f1a527a7ca7a91
+heads:
+- c1bd5a4821aa5e099a48034e3feeb1d7818c1560
+formerly:
+  features:
+  - debug-hindsight-offline-smoke
+  debug:
+    hindsight-offline-smoke: hindsight-offline-smoke
