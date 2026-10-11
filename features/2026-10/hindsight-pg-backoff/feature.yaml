@@ -1,0 +1,9 @@
+fr_schema: 1
+base: 5c05aaaf52d6b76adf81ee42bcea25fd74fad825
+heads:
+- b7e0cbce2967f54d4310ee2c18c6108896e817a9
+formerly:
+  features:
+  - debug-2026-10-10-hindsight-pg-backoff
+  debug:
+    hindsight-pg-backoff: 2026-10-10-hindsight-pg-backoff
