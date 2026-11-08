@@ -1,0 +1,18 @@
+fr_schema: 1
+branch: feat/hermes-ssh-bun-runtime
+base: 32ff1f1ba91539d9afd72a8f37f14dd9dfcd9675
+heads:
+- 752a360f24159c7106d27376795b007519df36aa
+formerly:
+  features:
+  - feat__hermes-ssh-bun-runtime
+  - 2026-08-03--orch--hermes-retrieval-store-sidecar
+  plans:
+    hermes-ssh-bun-runtime: 2026-08-03-hermes-ssh-bun-runtime
+  runs:
+    hermes-ssh-bun-runtime: 2026-10-11-feat-hermes-ssh-bun-runtime
+  merge_records:
+  - base: 32ff1f1ba91539d9afd72a8f37f14dd9dfcd9675
+    heads:
+    - 752a360f24159c7106d27376795b007519df36aa
+    merged: 752a360f24159c7106d27376795b007519df36aa
