@@ -1,0 +1,9 @@
+fr_schema: 1
+base: dbdf5f69f39a8cfaf729f732e56a725f98c311ce
+heads:
+- 960b10b41adb0fb71a973f33af410fa89d0a9159
+formerly:
+  features:
+  - 2026-05-06-vk-rebuild-state-machine
+  plans:
+    bridge-vk-library-integration: 2026-05-12-bridge-vk-library-integration
