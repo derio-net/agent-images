@@ -1,0 +1,12 @@
+fr_schema: 1
+base: dbdf5f69f39a8cfaf729f732e56a725f98c311ce
+heads:
+- 960b10b41adb0fb71a973f33af410fa89d0a9159
+formerly:
+  features:
+  - 2026-04-18-persistent-agent-reliability
+  spec: 2026-04-18-persistent-agent-reliability
+  plans:
+    persistent-agent-reliability: 2026-04-18-persistent-agent-reliability
+    vk-bridge-warn-patterns: 2026-04-22-vk-bridge-warn-patterns
+    vk-local-memory-profile: 2026-04-22-vk-local-memory-profile
