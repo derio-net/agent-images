@@ -1,0 +1,18 @@
+fr_schema: 1
+branch: feat/upstream-version-sweep
+base: dbdf5f69f39a8cfaf729f732e56a725f98c311ce
+heads:
+- 960b10b41adb0fb71a973f33af410fa89d0a9159
+formerly:
+  features:
+  - feat__upstream-version-sweep
+  - 2026-07-23--agents--agent-images-upstream-version-sweep
+  plans:
+    agents-agent-images-version-sweep: 2026-07-23--agents--agent-images-version-sweep
+  runs:
+    upstream-version-sweep: 2026-10-11-feat-upstream-version-sweep
+  merge_records:
+  - base: dbdf5f69f39a8cfaf729f732e56a725f98c311ce
+    heads:
+    - 960b10b41adb0fb71a973f33af410fa89d0a9159
+    merged: 960b10b41adb0fb71a973f33af410fa89d0a9159
