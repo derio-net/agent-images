@@ -1,0 +1,10 @@
+fr_schema: 1
+base: dbdf5f69f39a8cfaf729f732e56a725f98c311ce
+heads:
+- 960b10b41adb0fb71a973f33af410fa89d0a9159
+formerly:
+  features:
+  - 2026-05-12-agent-shells-batch
+  spec: 2026-05-12-agent-shells-batch
+  plans:
+    agent-shells-batch: 2026-06-01-agent-shells-batch
