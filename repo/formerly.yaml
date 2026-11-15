@@ -1,0 +1,16 @@
+features:
+- repo
+paths:
+  docs/fr/plans/2026-04-14-bridge-fail-loud-and-blocker-preamble.md.v1-archive: old-plans/2026-04-14-bridge-fail-loud-and-blocker-preamble.md.v1-archive
+  docs/fr/plans/2026-04-18-persistent-agent-reliability.md.v1-archive: old-plans/2026-04-18-persistent-agent-reliability.md.v1-archive
+  docs/fr/plans/2026-04-20-parallel-dispatch-dag-bridge-audit.md.v1-archive: old-plans/2026-04-20-parallel-dispatch-dag-bridge-audit.md.v1-archive
+  docs/fr/plans/2026-04-22-silent-reconnect-phantoms.md.v1-archive: old-plans/2026-04-22-silent-reconnect-phantoms.md.v1-archive
+  docs/fr/plans/2026-04-22-vk-bridge-warn-patterns.md.v1-archive: old-plans/2026-04-22-vk-bridge-warn-patterns.md.v1-archive
+  docs/fr/plans/2026-04-22-vk-local-memory-profile.md.v1-archive: old-plans/2026-04-22-vk-local-memory-profile.md.v1-archive
+  docs/fr/plans/2026-04-23-bridge-robustness-fixes.md.v1-archive: old-plans/2026-04-23-bridge-robustness-fixes.md.v1-archive
+  docs/fr/plans/2026-04-27--agents--restart-resilience.md.v1-archive: old-plans/2026-04-27--agents--restart-resilience.md.v1-archive
+merge_records:
+- base: dbdf5f69f39a8cfaf729f732e56a725f98c311ce
+  heads:
+  - 960b10b41adb0fb71a973f33af410fa89d0a9159
+  merged: 960b10b41adb0fb71a973f33af410fa89d0a9159
