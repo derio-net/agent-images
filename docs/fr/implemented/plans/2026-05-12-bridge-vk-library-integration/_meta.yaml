@@ -1,5 +1,0 @@
-schema_version: 2
-plan: 2026-05-12-bridge-vk-library-integration
-spec: docs/superpowers/specs/2026-05-06-vk-rebuild-state-machine-design.md
-target_repo: derio-net/agent-images
-created: '2026-05-12'

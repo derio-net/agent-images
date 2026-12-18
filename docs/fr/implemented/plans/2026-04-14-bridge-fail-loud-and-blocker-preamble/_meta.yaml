@@ -1,5 +1,0 @@
-schema_version: 2
-plan: 2026-04-14-bridge-fail-loud-and-blocker-preamble
-spec: derio-net/superpowers-for-vk:docs/superpowers/specs/2026-04-14-archive-and-unified-descriptions-design.md
-target_repo: derio-net/agent-images
-created: '2026-04-14'

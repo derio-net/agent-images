@@ -1,5 +1,0 @@
-schema_version: 2
-plan: 2026-05-17-v2-bridge-cutover
-spec: derio-net/superpowers-for-vk:docs/superpowers/specs/2026-05-17-v2-bridge-rebuild-design.md
-target_repo: derio-net/agent-images
-created: '2026-05-17'
