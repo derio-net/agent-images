@@ -1,0 +1,20 @@
+fr_schema: 1
+branch: feat/batch-hindsight-giveup-signal
+base: 960b10b41adb0fb71a973f33af410fa89d0a9159
+heads:
+- c7e80e8681ec8b611c2ff35d5a40a80c7dd01e80
+formerly:
+  features:
+  - feat__batch-hindsight-giveup-signal
+  - 2026-11-14-hindsight-giveup-signal
+  spec: 2026-11-14-hindsight-giveup-signal
+  plans:
+    hindsight-giveup-signal: 2026-11-14-hindsight-giveup-signal
+  runs:
+    batch-hindsight-giveup-signal: 2026-11-14-feat-batch-hindsight-giveup-signal
+  acceptance_merged: 960b10b41adb0fb71a973f33af410fa89d0a9159
+  merge_records:
+  - base: dbdf5f69f39a8cfaf729f732e56a725f98c311ce
+    heads:
+    - 960b10b41adb0fb71a973f33af410fa89d0a9159
+    merged: 960b10b41adb0fb71a973f33af410fa89d0a9159
