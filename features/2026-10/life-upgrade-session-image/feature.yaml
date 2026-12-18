@@ -1,0 +1,9 @@
+fr_schema: 1
+base: 960b10b41adb0fb71a973f33af410fa89d0a9159
+heads:
+- c7e80e8681ec8b611c2ff35d5a40a80c7dd01e80
+formerly:
+  features:
+  - 2026-10-31--life--update-security-lifecycle
+  plans:
+    life-upgrade-session-image: 2026-10-31--life--upgrade-session-image
