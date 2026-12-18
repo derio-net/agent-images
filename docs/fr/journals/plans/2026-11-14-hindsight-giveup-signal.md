@@ -1,4 +1,4 @@
-<!-- fr:journal-schema=4 -->
+<!-- fr:journal-schema=6 -->
 # Journal: 2026-11-14-hindsight-giveup-signal
 
 <!-- fr:journal kind=discovery scope=plan id=p1-ci-yaml-unproven created=2026-11-14T21:42:45+00:00 phase=1 -->

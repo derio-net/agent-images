@@ -1,3 +1,6 @@
+---
+fr_schema: 4
+---
 # Dynamic Repo Discovery for vk-issue-bridge
 
 **Date:** 2026-04-13

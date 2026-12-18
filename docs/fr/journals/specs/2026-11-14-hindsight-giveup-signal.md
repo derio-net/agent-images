@@ -1,4 +1,4 @@
-<!-- fr:journal-schema=4 -->
+<!-- fr:journal-schema=6 -->
 # Journal: 2026-11-14-hindsight-giveup-signal
 
 <!-- fr:journal kind=discovery scope=spec id=operator-brief created=2026-11-14T21:23:05+00:00 input=true -->
