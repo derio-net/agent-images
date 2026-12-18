@@ -1,3 +1,6 @@
+---
+fr_schema: 4
+---
 # Hindsight give-up made visible, the duplicate-turn fence on by default, and #170's leftovers
 
 Batch `hindsight-giveup-signal`, closing derio-net/agent-images#170. The batch collects
@@ -65,14 +68,16 @@ own fallback step P7.T1.S2.
 
 ## Requirements
 
-R1. Before postgres starts, the hindsight container checks whether anything already accepts connections on 127.0.0.1:5433; if so it fails boot loudly, naming the port, and the container exits non-zero before any postmaster is started.
-R2. hindsight-api starts only against our own postgres: before exec it compares the serving cluster's system identifier with the one in our PGDATA, and on a mismatch (or when it cannot read either) it refuses to start, says why, and halts the container non-zero.
-R3. When postgres gives up (the #160 bounded backoff reaches its limit), the container exits non-zero instead of staying up with postgres down, so kubelet's restart backoff and the container's restart count are the visible signal; the backoff that prevents a fork storm is kept.
-R4. With postgres given up or foreign, hindsight's `/health` never answers healthy: the API is either not serving or the container has exited.
-R5. The post-turn fence ends the harness session by default on every send path, legacy `/session/send`, `/v1/session/send` and the `agent-session send` CLI; only an explicit JSON `false` for `end_session` keeps the session, and for claude the conversation still resumes on the next send (other agent profiles start fresh each turn unless they opt out).
-R6. The README documents the new fence default, its cost (cold start per turn, no proactive compaction, no conversation continuity for non-claude agents) and the `end_session: false` opt-out.
-R7. No `0.8.4` hindsight-api version string remains, and a test fails if a hindsight-api version mentioned in the image's README, Dockerfile comment or run script disagrees with `ARG HINDSIGHT_API_VERSION`.
-R8. The version-sweep plan is reconciled: phase 6 is recorded as done at #155's merge, P7.T1.S2 is ticked ("omnictl left at v0.45.1: the Omni server version was not established"), the real omnictl-to-server discovery is filed as an agent-images issue, and the plan and its run cursor are closed out.
+| ID | Requirement |
+|----|-------------|
+| R1 | Before postgres starts, the hindsight container checks whether anything already accepts connections on 127.0.0.1:5433; if so it fails boot loudly, naming the port, and the container exits non-zero before any postmaster is started. |
+| R2 | hindsight-api starts only against our own postgres: before exec it compares the serving cluster's system identifier with the one in our PGDATA, and on a mismatch (or when it cannot read either) it refuses to start, says why, and halts the container non-zero. |
+| R3 | When postgres gives up (the #160 bounded backoff reaches its limit), the container exits non-zero instead of staying up with postgres down, so kubelet's restart backoff and the container's restart count are the visible signal; the backoff that prevents a fork storm is kept. |
+| R4 | With postgres given up or foreign, hindsight's `/health` never answers healthy: the API is either not serving or the container has exited. |
+| R5 | The post-turn fence ends the harness session by default on every send path, legacy `/session/send`, `/v1/session/send` and the `agent-session send` CLI; only an explicit JSON `false` for `end_session` keeps the session, and for claude the conversation still resumes on the next send (other agent profiles start fresh each turn unless they opt out). |
+| R6 | The README documents the new fence default, its cost (cold start per turn, no proactive compaction, no conversation continuity for non-claude agents) and the `end_session: false` opt-out. |
+| R7 | No `0.8.4` hindsight-api version string remains, and a test fails if a hindsight-api version mentioned in the image's README, Dockerfile comment or run script disagrees with `ARG HINDSIGHT_API_VERSION`. |
+| R8 | The version-sweep plan is reconciled: phase 6 is recorded as done at #155's merge, P7.T1.S2 is ticked ("omnictl left at v0.45.1: the Omni server version was not established"), the real omnictl-to-server discovery is filed as an agent-images issue, and the plan and its run cursor are closed out. |
 
 ## Design
 
